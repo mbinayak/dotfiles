@@ -1,0 +1,5 @@
+require('binayak.options')
+require('binayak.keymaps')
+require('binayak.terminal').setup()
+require('binayak.lazy_init')
+require('binayak.lsp')
