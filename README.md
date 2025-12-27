@@ -2,6 +2,8 @@
 
 ### Install with <b>stow<b>:
 ```bash
-stow .
+stow nvim
+stow tmux
+stow zsh
 ```
 
