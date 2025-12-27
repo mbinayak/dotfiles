@@ -2,11 +2,11 @@ return {
   {
     "mfussenegger/nvim-dap",
     dependencies = {
-      "leoluz/nvim-dap-go",
       "rcarriga/nvim-dap-ui",
-      "theHamsta/nvim-dap-virtual-text",
       "nvim-neotest/nvim-nio",
+      "theHamsta/nvim-dap-virtual-text",
       "williamboman/mason.nvim",
+      "leoluz/nvim-dap-go",
     },
     config = function()
       local dap = require "dap"

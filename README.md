@@ -5,5 +5,6 @@
 stow nvim
 stow tmux
 stow zsh
+stow starship
 ```
 

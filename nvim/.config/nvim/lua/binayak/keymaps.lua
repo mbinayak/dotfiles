@@ -38,10 +38,10 @@ map({ "n", "v" }, "<leader>d", [["_d]], opts)
 -- =====================================================
 -- Windows
 -- =====================================================
-map("n", "<C-h>", "<C-w>h", opts)
-map("n", "<C-j>", "<C-w>j", opts)
-map("n", "<C-k>", "<C-w>k", opts)
-map("n", "<C-l>", "<C-w>l", opts)
+-- map("n", "<C-h>", "<C-w>h", opts)
+-- map("n", "<C-j>", "<C-w>j", opts)
+-- map("n", "<C-k>", "<C-w>k", opts)
+-- map("n", "<C-l>", "<C-w>l", opts)
 
 map("n", "<leader>sv", "<C-w>v", opts)
 map("n", "<leader>sh", "<C-w>s", opts)
