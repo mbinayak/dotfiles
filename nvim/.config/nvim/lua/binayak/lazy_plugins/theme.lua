@@ -1,8 +1,38 @@
+local function setColorScheme(theme)
+  local color = theme or 'monokai-pro'
+  vim.cmd.colorscheme(color)
+end
+
 return {
+  {
+    'rebelot/kanagawa.nvim',
+    priority = 1000,
+    lazy = false,
+    enabled = true,
+    build = "KanagawaCompile",
+    opts = {
+      compile = true,             -- enable compiling the colorscheme
+      undercurl = true,            -- enable undercurls
+      transparent = true,
+      dimInactive = false,
+      terminalColors = true,       -- define vim.g.terminal_color_{0,17}
+      theme = "dragon", -- wave, dragon, lotus
+      background = {
+        dark = "wave",
+        light = "lotus"
+      },
+    },
+    config = function(_, opts)
+      require('kanagawa').setup(opts)
+      setColorScheme('kanagawa')
+    end,
+  },
   {
     "catppuccin/nvim",
     name = "catppuccin",
     priority = 1000,
+    lazy = false,
+    enabled = false,
     opts = {
       flavour = "frappe", -- latte, frappe, macchiato, mocha
       background = { -- :h background
@@ -18,7 +48,7 @@ return {
     },
     config = function(_, opts)
       require("catppuccin").setup(opts)
-      vim.cmd.colorscheme "catppuccin"
+      setColorScheme("catppuccin")
     end,
   },
   {
@@ -26,6 +56,7 @@ return {
     name = 'monokai-pro',
     priority = 1000,
     lazy = false,
+    enabled = false,
     opts = {
       filter = "pro", -- pro | classic | octagon | machine | ristretto | spectrum 
       transparent_background = true,
@@ -47,7 +78,7 @@ return {
     },
     config = function(_, opts)
       -- require("monokai-pro").setup(opts)
-      -- vim.cmd.colorscheme("monokai-pro")
+      -- setColorScheme("monokai-pro")
     end,
   },
 }
