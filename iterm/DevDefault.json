@@ -72,7 +72,6 @@
     "Alpha Component" : 1,
     "Green Component" : 0.26474356651306152
   },
-  "Has Hotkey" : false,
   "Blinking Cursor" : false,
   "Selected Text Color (Light)" : {
     "Red Component" : 0,
@@ -145,7 +144,7 @@
   },
   "Silence Bell" : false,
   "Rows" : 25,
-  "Guid" : "4ABB98A7-6138-4046-8465-EE1297CDCE29",
+  "Guid" : "205CBFE4-CD1F-487E-A2D5-0DF9792C8F9E",
   "Ansi 14 Color (Dark)" : {
     "Red Component" : 0.37597531080245972,
     "Color Space" : "sRGB",
@@ -230,9 +229,6 @@
     "Green Component" : 0
   },
   "Vertical Spacing" : 1,
-  "Bound Hosts" : [
-
-  ],
   "Disable Window Resizing" : true,
   "Close Sessions On End" : true,
   "Selection Color (Dark)" : {
@@ -340,7 +336,7 @@
     "Alpha Component" : 1,
     "Green Component" : 0.23660069704055786
   },
-  "Name" : "DevDefault",
+  "Name" : "Default",
   "Transparency" : 0.15318638392857142,
   "Horizontal Spacing" : 1,
   "Cursor Color (Dark)" : {
@@ -507,8 +503,9 @@
     "Alpha Component" : 1,
     "Green Component" : 0.7607843279838562
   },
-  "Normal Font" : "FiraCodeNF-Reg 15",
+  "Background Image Mode" : 0,
   "Unlimited Scrollback" : false,
+  "Normal Font" : "FiraCodeNF-Reg 15",
   "Ansi 12 Color (Light)" : {
     "Red Component" : 0.65349078178405762,
     "Color Space" : "sRGB",
